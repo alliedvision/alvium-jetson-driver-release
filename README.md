@@ -1,9 +1,9 @@
-# Allied Vision Alvium CSI driver for Jetpack 7.2
+# Allied Vision Alvium CSI driver for Jetpack 7.2.1
 
 ## Compatibility
 
 ### SoMs + Carrier Boards 
-- **New** Jetson Thor T5000/T4000 + forecr DSBOARD-THRMAX carrier
+- Jetson Thor T5000/T4000 + forecr DSBOARD-THRMAX carrier
 - Jetson AGX Orin DevKit
 - Jetson Orin Nano DevKit
 - Jetson Orin NX + forecr DSBOARD-ORNX carrier
